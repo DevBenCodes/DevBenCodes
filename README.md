@@ -1,16 +1,17 @@
-## Hi there 👋
+<h1>Developer skills</h1>
 
-<!--
-**DevBenCodes/DevBenCodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>Tools</h2>
 
-Here are some ideas to get you started:
+[![Tools](https://skillicons.dev/icons?i=blender,figma,notion)](https://skillicons.dev)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2>Languages</h2>
+
+[![Languages](https://skillicons.dev/icons?i=css,html,js,lua,postgres,react,swift)](https://skillicons.dev)
+
+<h2>Development</h2>
+
+[![Development](https://skillicons.dev/icons?i=github,git,godot,pycharm,webstorm,vscode)](https://skillicons.dev)
+
+<h2>Cloud</h2>
+
+[![Cloud](https://skillicons.dev/icons?i=appwrite,firebase)](https://skillicons.dev)
