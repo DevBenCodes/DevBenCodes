@@ -1,3 +1,6 @@
+<h1 align="center">Welcome to my profile!</h1>
+<p align="center">I'm Ben a developer from the UK focusing on making websites and apps with the dream of one day becoming an app developer for macOS and iOS platforms. Feel free to check out my projects and repositories.</p>
+  
 <h1>Developer skills</h1>
 
 <h2>Tools</h2>
