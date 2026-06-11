@@ -9,12 +9,12 @@
 
 <h2>Languages</h2>
 
-[![Languages](https://skillicons.dev/icons?i=css,html,js,lua,postgres,react,swift)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=html,css,javascript,swift,python,lua)](https://skillicons.dev)
 
 <h2>Development</h2>
 
-[![Development](https://skillicons.dev/icons?i=github,git,godot,pycharm,webstorm,vscode)](https://skillicons.dev)
+[![Development](https://skillicons.dev/icons?i=github,git,godot,pycharm,vscode)](https://skillicons.dev)
 
 <h2>Cloud</h2>
 
-[![Cloud](https://skillicons.dev/icons?i=appwrite,firebase)](https://skillicons.dev)
+[![Cloud](https://skillicons.dev/icons?i=cloudflare,firebase)](https://skillicons.dev)
